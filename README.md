@@ -31,11 +31,6 @@ Global controls: **SPREAD** (LFO offset between left and right, 0-180Â°; at 180Â
 - Double-click a knob to reset it, click the number to type a value, hover for tooltips. The window resizes from 75 % to 200 %.
 - There are also hidden surprises when some knobs are pushed to the limit.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroMod-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroMod.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
